@@ -2766,3 +2766,582 @@ body {
     width: 100%;
   }
 }
+/* =====================================
+   TRADEMASTER PRO - COLOR & MOBILE FIX
+===================================== */
+
+/* Clearer text colors */
+body {
+  color: #f8fafc;
+}
+
+p,
+label,
+small,
+.stat-top,
+.summary-row,
+.settings-field label {
+  color: #cbd5e1;
+}
+
+.topbar p,
+.section-heading p,
+.panel-heading p,
+.products-header p,
+.suppliers-header p,
+.customers-header p,
+.purchases-header p,
+.sales-header p,
+.inventory-header p,
+.expenses-header p,
+.reports-header p,
+.settings-header p {
+  color: #b6c2d2;
+}
+
+.empty-products,
+.empty-suppliers,
+.empty-customers,
+.empty-purchases,
+.empty-sales,
+.empty-inventory,
+.empty-expenses,
+.report-empty p {
+  color: #c0cad8 !important;
+}
+
+input,
+select,
+textarea {
+  color: #ffffff;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #aab6c7 !important;
+  opacity: 1;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Better readability for tables */
+.products-table td,
+.suppliers-table td,
+.customers-table td,
+.purchases-table td,
+.sales-table td,
+.inventory-table td,
+.expenses-table td {
+  color: #edf2f7;
+}
+
+.products-table th,
+.suppliers-table th,
+.customers-table th,
+.purchases-table th,
+.sales-table th,
+.inventory-table th,
+.expenses-table th {
+  color: #ffda80;
+}
+
+/* General layout protection */
+.app,
+.main {
+  min-width: 0;
+}
+
+.main {
+  width: 100%;
+}
+
+img,
+table {
+  max-width: 100%;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+  .main {
+    padding: 22px 16px;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .inventory-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .report-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 750px) {
+  .app {
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+  }
+
+  /* Sidebar becomes a top navigation */
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    padding: 15px;
+    border-right: none;
+    border-bottom: 1px solid #35445d;
+  }
+
+  .brand {
+    justify-content: flex-start;
+    margin-bottom: 18px;
+  }
+
+  .brand h2,
+  .brand span,
+  .menu-label,
+  .sidebar-bottom div:last-child {
+    display: block;
+  }
+
+  .brand h2 {
+    font-size: 17px;
+  }
+
+  .brand span {
+    font-size: 9px;
+  }
+
+  .sidebar nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .nav-item {
+    width: 100%;
+    min-width: 0;
+    justify-content: flex-start;
+    padding: 11px 9px;
+    font-size: 12px;
+    gap: 8px;
+    white-space: normal;
+  }
+
+  .nav-item i {
+    display: none;
+  }
+
+  .nav-item:hover {
+    transform: none;
+  }
+
+  .sidebar-bottom {
+    margin-top: 18px;
+    padding-top: 13px;
+  }
+
+  .main {
+    width: 100%;
+    min-width: 0;
+    padding: 20px 13px;
+  }
+
+  .topbar {
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .topbar h1 {
+    font-size: 22px;
+  }
+
+  .top-actions {
+    gap: 8px;
+  }
+
+  .welcome {
+    padding: 23px 17px;
+    min-height: 160px;
+  }
+
+  .welcome h2 {
+    font-size: 20px;
+  }
+
+  .welcome p {
+    line-height: 1.7;
+  }
+
+  .welcome-decoration {
+    right: 0;
+    font-size: 120px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .stat-card {
+    min-width: 0;
+    padding: 15px;
+  }
+
+  .stat-card h2 {
+    font-size: 20px;
+    overflow-wrap: anywhere;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    min-width: 0;
+    padding: 16px;
+  }
+
+  .section-heading,
+  .panel-heading {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  /* Forms */
+  .product-form,
+  .supplier-form,
+  .customer-form,
+  .purchase-form,
+  .sale-form,
+  .inventory-form,
+  .expense-form {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+
+  .product-form h2,
+  .supplier-form h2,
+  .customer-form h2,
+  .purchase-form h2,
+  .sale-form h2,
+  .purchase-notes,
+  .sale-notes,
+  .supplier-form textarea,
+  .customer-form textarea,
+  .expense-form h3,
+  .expense-form textarea {
+    grid-column: 1;
+  }
+
+  .purchase-form-actions,
+  .sale-form-actions,
+  .supplier-form-actions,
+  .customer-form-actions,
+  .inventory-form-actions,
+  .expense-form-actions {
+    grid-column: 1;
+    flex-wrap: wrap;
+  }
+
+  /* Settings */
+  .settings-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-sidebar {
+    width: 100%;
+  }
+
+  .settings-content {
+    width: 100%;
+    padding: 16px;
+  }
+
+  .settings-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Tables can scroll horizontally */
+  .products-table-container,
+  .suppliers-table-container,
+  .customers-table-container,
+  .purchases-table-container,
+  .sales-table-container,
+  .inventory-table-container,
+  .expenses-table-container {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .products-table,
+  .suppliers-table,
+  .customers-table,
+  .purchases-table,
+  .sales-table,
+  .inventory-table,
+  .expenses-table {
+    min-width: 750px;
+  }
+
+  /* Reports */
+  .report-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .report-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =====================================
+   SMALL PHONES
+===================================== */
+
+@media (max-width: 400px) {
+  .main {
+    padding: 16px 10px;
+  }
+
+  .sidebar {
+    padding: 12px 10px;
+  }
+
+  .nav-item {
+    font-size: 11px;
+    padding: 10px 7px;
+  }
+
+  .nav-item span {
+    font-size: 15px;
+  }
+
+  .topbar h1 {
+    font-size: 19px;
+  }
+
+  .stats-grid,
+  .purchase-summary,
+  .sale-summary,
+  .expense-summary,
+  .inventory-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .report-metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .products-header h1,
+  .suppliers-header h1,
+  .customers-header h1,
+  .purchases-header h1,
+  .sales-header h1 {
+    font-size: 22px;
+  }
+
+  .add-product-btn,
+  .add-supplier-btn,
+  .add-customer-btn,
+  .add-purchase-btn,
+  .add-sale-btn,
+  .add-inventory-btn,
+  .add-expense-btn {
+    max-width: 100%;
+  }
+}
+
+/* Prevent iPhone input zoom */
+@media (max-width: 750px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+/* TRADEMASTER PRO - TEXT VISIBILITY FIX */
+
+body,
+.app {
+  color: #f1f5f9 !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+p, span, label, small,
+th, td, li {
+  color: #e2e8f0;
+}
+
+/* Form labels and text */
+input,
+textarea,
+select {
+  color: #f8fafc !important;
+  background-color: #172338 !important;
+}
+
+/* Placeholder text */
+input::placeholder,
+textarea::placeholder {
+  color: #aab7ca !important;
+  opacity: 1;
+}
+
+/* Table text */
+table th {
+  color: #f5c451 !important;
+}
+
+table td {
+  color: #e2e8f0 !important;
+}
+
+/* Muted text */
+.subtitle,
+.description,
+.muted,
+small {
+  color: #b8c4d6 !important;
+}
+
+/* Buttons */
+button {
+  color: #ffffff;
+}
+
+/* Links */
+a {
+  color: #f5c451;
+}
+
+/* Keep dark backgrounds readable */
+.card,
+.form-group,
+.stat-card {
+  color: #f1f5f9;
+}
+/* TRADEMASTER PRO - MOBILE RESPONSIVE FIX */
+
+@media screen and (max-width: 750px) {
+
+  * {
+    max-width: 100%;
+  }
+
+  .app {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Sidebar */
+  .sidebar {
+    width: 100% !important;
+    min-width: 100% !important;
+    height: auto !important;
+    position: relative !important;
+    padding: 12px !important;
+  }
+
+  .sidebar nav {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+  }
+
+  .sidebar a,
+  .sidebar button,
+  .sidebar .nav-item {
+    width: 100% !important;
+    font-size: 13px !important;
+    padding: 10px 6px !important;
+    white-space: normal;
+  }
+
+  /* Main content */
+  .main-content,
+  .main,
+  .content,
+  .page-content {
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 12px !important;
+    margin: 0 !important;
+  }
+
+  /* Cards and dashboard */
+  .stats-grid,
+  .dashboard-grid,
+  .cards-grid,
+  .summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  /* Forms */
+  form,
+  .form-grid {
+    width: 100%;
+    grid-template-columns: 1fr !important;
+  }
+
+  input,
+  select,
+  textarea {
+    width: 100% !important;
+    min-width: 0 !important;
+    font-size: 16px !important;
+  }
+
+  /* Tables */
+  table {
+    min-width: 600px;
+  }
+
+  .table-container,
+  .table-wrapper {
+    width: 100%;
+    overflow-x: auto !important;
+  }
+
+  /* Headings */
+  h1 {
+    font-size: 23px !important;
+  }
+
+  h2 {
+    font-size: 19px !important;
+  }
+
+  /* Prevent horizontal scrolling */
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .stats-grid,
+  .dashboard-grid,
+  .cards-grid,
+  .summary-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
